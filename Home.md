@@ -15,3 +15,9 @@ My first job after Grad School was to join my future (and current) wife Shannen 
 
 I first realized the principle of "Delight your Users" -- Computers are shit, people suffer using then, those of us with skills can make a difference in their lives.
 
+I transitioned from Geophysicist to Research Lab support until a few years later I was on a development team at the Nat'l Center for Atmospheric Research running an online library. I was Ops specialist.  From a few years of attending and participating in Usenix LISA conferences I had learned:
+- to automate systems and orchestration, with CfEngine and my own scripts with Make and M4 and env vars
+- to write tests for my changes (write test, observe failing test, write configuration change, apply, retest)
+- to work together with the developers, sitting in on the planning meeting and reviews, giving them tools to access logs and monitors, and to let them launch updates (but with me at their shoulder) and to enable daytime releases.
+
+We moved to the DC area for my wife's job, and I was excited to land a position with NIH/NCBI - which supports genomic research and great public tools like PubMed. It was the first time I had the chance to work with HPC and a systems numbering in the 100s of nodes. 
