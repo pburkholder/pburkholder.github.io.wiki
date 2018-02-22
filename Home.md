@@ -21,3 +21,21 @@ I transitioned from Geophysicist to Research Lab support until a few years later
 - to work together with the developers, sitting in on the planning meeting and reviews, giving them tools to access logs and monitors, and to let them launch updates (but with me at their shoulder) and to enable daytime releases.
 
 We moved to the DC area for my wife's job, and I was excited to land a position with NIH/NCBI - which supports genomic research and great public tools like PubMed. It was the first time I had the chance to work with HPC and a systems numbering in the 100s of nodes. 
+
+
+Where this is heading:
+- dev/ops separation didn't work / mistrust / mis-aligned incentives
+
+Moved to Agile teams:
+- still separation
+- finally saw Allspaw/Hammond and caught the DevOps bug
+- Adam Jacob woke me to the relative unimportance of uptime.
+
+Small StartUp - AWS - fully automated
+- still needed Ops to run deploys, midnight releases, HiPAA deemed incompatible with info sharing, but learned a lot of AWS, Puppet, Chef and orchestration
+
+Chef
+
+Here's the pattern:
+- Trust
+- 
